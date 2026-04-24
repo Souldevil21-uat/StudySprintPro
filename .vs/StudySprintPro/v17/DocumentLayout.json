@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHib Repositories\\StudySprintPro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\predictionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:predictionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\studygoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:studygoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\sessionentryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:sessionentryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\sessionentryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:sessionentryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\studysession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:studysession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|d:\\githib repositories\\studysprintpro\\studyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB6EB7CE-AB13-4A42-B007-99CB8998CBA1}|StudySprintPro.csproj|solutionrelative:studyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PredictionHelper.cs",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\PredictionHelper.cs",
+              "RelativeDocumentMoniker": "PredictionHelper.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\PredictionHelper.cs",
+              "RelativeToolTip": "PredictionHelper.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:27:48.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DatabaseHelper.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\DatabaseHelper.cs",
+              "RelativeToolTip": "DatabaseHelper.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAwEUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:27:15.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudyGoal.cs",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\StudyGoal.cs",
+              "RelativeDocumentMoniker": "StudyGoal.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\StudyGoal.cs",
+              "RelativeToolTip": "StudyGoal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:26:48.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudySession.cs",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\StudySession.cs",
+              "RelativeDocumentMoniker": "StudySession.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\StudySession.cs",
+              "RelativeToolTip": "StudySession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:26:25.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudyItem.cs",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\StudyItem.cs",
+              "RelativeDocumentMoniker": "StudyItem.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\StudyItem.cs",
+              "RelativeToolTip": "StudyItem.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:25:55.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportForm.cs [Design]",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\ReportForm.cs",
+              "RelativeDocumentMoniker": "ReportForm.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\ReportForm.cs [Design]",
+              "RelativeToolTip": "ReportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:00:36.963Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwBUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:05:03.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SessionEntryForm.cs [Design]",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\SessionEntryForm.cs",
+              "RelativeDocumentMoniker": "SessionEntryForm.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\SessionEntryForm.cs [Design]",
+              "RelativeToolTip": "SessionEntryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:00:25.092Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SessionEntryForm.cs",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\SessionEntryForm.cs",
+              "RelativeDocumentMoniker": "SessionEntryForm.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\SessionEntryForm.cs",
+              "RelativeToolTip": "SessionEntryForm.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:32:09.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportForm.cs",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\ReportForm.cs",
+              "RelativeDocumentMoniker": "ReportForm.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\ReportForm.cs",
+              "RelativeToolTip": "ReportForm.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA8wDEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:33:36.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIA2wDkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:40:49.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\GitHib Repositories\\StudySprintPro\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\GitHib Repositories\\StudySprintPro\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:41:43.995Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

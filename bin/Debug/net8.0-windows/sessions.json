@@ -1,0 +1,18 @@
+[
+  {
+    "Subject": "Math",
+    "MinutesStudied": 25,
+    "ProductivityRating": "Average",
+    "Id": 0,
+    "Title": "Calculus",
+    "DateCreated": "2026-04-17T07:50:27.9101975-05:00"
+  },
+  {
+    "Subject": "Computers",
+    "MinutesStudied": 13,
+    "ProductivityRating": "Excellent",
+    "Id": 0,
+    "Title": "Programming",
+    "DateCreated": "2026-04-17T07:56:38.0572497-05:00"
+  }
+]
